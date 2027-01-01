@@ -17,5 +17,5 @@ Conceptual challenges in frontend development, especially architecture, develope
 _Avoid_: Framework-specific implementation work as the primary positioning
 
 **Profile visual language**:
-Modular ledger cards use GitHub-native neutral surfaces, restrained contribution greens, explicit evidence cells, dedicated desktop and mobile compositions, and an automatic dark theme.
-_Avoid_: One large poster-style dashboard, decorative gradients, badge walls, desktop cards merely scaled down on mobile
+Profile cards follow the README typography and spacing, with neutral surfaces, muted blue-gray icons, dedicated desktop and mobile layouts, and an automatic dark theme.
+_Avoid_: GitHub interface replicas, green highlights, decorative gradients, badge walls, desktop cards merely scaled down on mobile

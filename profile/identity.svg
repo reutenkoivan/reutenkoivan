@@ -1,38 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="840" height="176" viewBox="0 0 840 176">
-  <title id="title">Ivan Reutenko — Frontend Architect</title>
-  <desc id="desc">Most recently Frontend Architect; previously Tech Lead and Team Lead. Focused on architecture, developer experience, and scalability.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="840" height="96" viewBox="0 0 840 96">
+  <title id="title">Ivan Reutenko — Industry experience</title>
+  <desc id="desc">Experience in FinTech (developer tools for a European bank), E-commerce (store and warehouse management in the EU), HealthTech (temperature monitoring in US hospitals), Geospatial (satellite imagery marketplace), and Automotive (US car sales platform).</desc>
   <style>
-    .card { fill: #ffffff; stroke: #d0d7de; }
-    .cell { fill: #f6f8fa; stroke: #d0d7de; }
-    .green { fill: #dafbe1; stroke: #9be9a8; }
-    .kicker { fill: #656d76; font: 700 10px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: 1px; }
-    .role { fill: #1f2328; font: 650 22px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    .history { fill: #656d76; font: 400 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    .history-strong { fill: #1f2328; font-weight: 600; }
-    .label { fill: #1f2328; font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    .detail { fill: #656d76; font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .surface { fill: #f5f7fa; }
+    .icon { fill: none; stroke: #43658b; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 12px; fill: #576476; }
+    .domain { font-size: 14px; font-weight: 600; fill: #1f2835; }
     @media (prefers-color-scheme: dark) {
-      .card { fill: #0d1117; stroke: #30363d; }
-      .cell { fill: #161b22; stroke: #30363d; }
-      .green { fill: #0e4429; stroke: #006d32; }
-      .kicker, .history, .detail { fill: #8d96a0; }
-      .role, .history-strong, .label { fill: #e6edf3; }
+      .surface { fill: #161d26; }
+      .icon { stroke: #90b2db; }
+      text { fill: #a1aebe; }
+      .domain { fill: #e6edf3; }
     }
   </style>
-  <rect class="card" x="0.5" y="0.5" width="839" height="175" rx="7"/>
-  <text class="kicker" x="22" y="27">MOST RECENTLY</text>
-  <text class="role" x="22" y="55">Frontend Architect</text>
-  <text class="history" x="818" y="53" text-anchor="end">Previously <tspan class="history-strong">Tech Lead</tspan> and <tspan class="history-strong">Team Lead</tspan></text>
+  <rect class="surface" width="840" height="96" rx="8"/>
 
-  <rect class="cell green" x="22" y="78" width="262" height="76" rx="4"/>
-  <text class="label" x="36" y="107">Architecture</text>
-  <text class="detail" x="36" y="129">Boundaries, contracts, evolvability</text>
+  <path class="icon" transform="translate(22 20)" d="M1.5 6 10 2l8.5 4v1H1.5zM4 9.5V15m4-5.5V15m4-5.5V15m4-5.5V15M1.5 17.5h17"/>
+  <text class="domain" x="49" y="35">FinTech</text>
+  <text x="22" y="55">Developer tools for <tspan x="22" dy="17">a European bank</tspan></text>
 
-  <rect class="cell" x="289" y="78" width="262" height="76" rx="4"/>
-  <text class="label" x="303" y="107">Developer experience</text>
-  <text class="detail" x="303" y="129">Fast feedback and paved paths</text>
+  <path class="icon" transform="translate(178 20)" d="m2.5 6 7.5-4 7.5 4v8L10 18l-7.5-4zM2.5 6 10 10l7.5-4M10 10v8m-3.75-14 7.5 4v3"/>
+  <text class="domain" x="205" y="35">E-commerce</text>
+  <text x="178" y="55">Store and warehouse <tspan x="178" dy="17">management in the EU</tspan></text>
 
-  <rect class="cell green" x="556" y="78" width="262" height="76" rx="4"/>
-  <text class="label" x="570" y="107">Scalability</text>
-  <text class="detail" x="570" y="129">Systems that survive growth</text>
+  <path class="icon" transform="translate(349 20)" d="M3.4 11.2C-.8 6 5.2-.2 10 4.6c4.8-4.8 10.8 1.4 6.6 6.6L10 17.7 5.8 13.5M1.4 10h5.4l1.7-3.1 2.6 6 1.6-2.9h2"/>
+  <text class="domain" x="376" y="35">HealthTech</text>
+  <text x="349" y="55">Temperature monitoring <tspan x="349" dy="17">in US hospitals</tspan></text>
+
+  <path class="icon" transform="translate(524 20)" d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0ZM2 10h16M10 2c-4.4 3-4.4 13 0 16 4.4-3 4.4-13 0-16Z"/>
+  <text class="domain" x="551" y="35">Geospatial</text>
+  <text x="524" y="55">Marketplace for <tspan x="524" dy="17">satellite imagery</tspan></text>
+
+  <path class="icon" transform="translate(684 20)" d="M2 10.5 4.7 5a2 2 0 0 1 1.8-1.1h7A2 2 0 0 1 15.3 5l2.7 5.5V15H2ZM3 9h14M5 12h1.5m7 0H15M3.5 15v2m13-2v2"/>
+  <text class="domain" x="711" y="35">Automotive</text>
+  <text x="684" y="55">Car sales platform <tspan x="684" dy="17">for the US market</tspan></text>
 </svg>
